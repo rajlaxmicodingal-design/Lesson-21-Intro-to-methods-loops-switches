@@ -1,0 +1,27 @@
+<!Doctype html>
+<html>
+
+<body>
+    <h2>Javascript String MEthods</h2>
+    <p>Basic Methods</p>
+    <script>
+        let text = "Hello World!";
+        let result1 = text.length; // length of the string
+        let result2 = text.toUpperCase(); // convert to uppercase
+        let result3 = text.toLowerCase(); // convert to lowercase
+        let result4 = text.slice(0, 5); // extract a part of the string
+        let result5 = text.replace("World", "Everyone"); // replace a substring
+        var pat = new RegExp("Hello");
+        var res = pat.test(text); // test for a match
+        document.write("Pattern Match for 'Hello': " + res + "<br>");
+
+        document.write("Original String: " + text + "<br>");
+        document.write("Length: " + result1 + "<br>");
+        document.write("Uppercase: " + result2 + "<br>");
+        document.write("Lowercase: " + result3 + "<br>");
+        document.write("Sliced String: " + result4 + "<br>");
+        document.write("Replaced String: " + result5 + "<br>");
+    </script>
+</body>
+
+</html>
